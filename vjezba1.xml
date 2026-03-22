@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <ime>Fabijan</ime>
+    <prezime>Starčević</prezime>
+    <jmbg>2258832258837</jmbg>
+    <datum_rodenja>12.05.2005.</datum_rodenja>
+    <godina_studija>2</godina_studija>
+    <studijski_program>Informatika</studijski_program>
+
+    <adresa>
+        <ulica>Kaptol 52</ulica>
+        <grad>Zagreb</grad>
+        <postanski_broj>10000</postanski_broj>
+    </adresa>
+</student>
